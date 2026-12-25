@@ -1,3 +1,7 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvora Nourish">
+
+**Every family, visit and batch in one workspace, with the follow-up that is due next.**
+
 # Zyvora Nourish
 
 [Client overview (PDF)](docs/Zyvora-Nourish-Client-Overview.pdf)
@@ -6,7 +10,6 @@
 
 Public website for Zyvora Nourish: community nutrition and field operations in one self-hosted workspace. **Synthetic data only.** The application source is private; this repository holds website content only.
 
-<img src="docs/assets/hero.svg" width="100%" alt="Zyvora Nourish">
 
 ## Live demo
 
@@ -16,16 +19,70 @@ The demo is a browser-local simulation of the same interface. It runs entirely o
 
 ## What it covers
 
-| Area | In the product |
-|---|---|
-| Families | Consent-based enrolment, search, centres, profile history |
-| Growth | Dated measurements and history charts, no invented growth standards |
-| Care | Visits, overdue queues, referrals closed only with an outcome |
-| Nutrition | Batches by expiry, checked deliveries, corrections with reasons |
-| Operations | Appointments, attendance, tasks, meal plans, immunisations, counselling, equipment |
-| Insights | Explained follow-up rules, duplicate review, stock-days estimates, optional AI briefings (aggregate counts only, with consent) |
-| Security | Three roles, tenant scoping, expiring sessions, audit trail |
-| Reporting | Live counts, CSV summary, versioned JSON export |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Families**
+
+Consent-based enrolment, search, centres, profile history
+
+</td>
+<td width="33%" valign="top">
+
+**Growth**
+
+Dated measurements and history charts, no invented growth standards
+
+</td>
+<td width="33%" valign="top">
+
+**Care**
+
+Visits, overdue queues, referrals closed only with an outcome
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Nutrition**
+
+Batches by expiry, checked deliveries, corrections with reasons
+
+</td>
+<td width="33%" valign="top">
+
+**Operations**
+
+Appointments, attendance, tasks, meal plans, immunisations, counselling, equipment
+
+</td>
+<td width="33%" valign="top">
+
+**Insights**
+
+Explained follow-up rules, duplicate review, stock-days estimates, optional AI briefings (aggregate counts only, with consent)
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Security**
+
+Three roles, tenant scoping, expiring sessions, audit trail
+
+</td>
+<td width="33%" valign="top">
+
+**Reporting**
+
+Live counts, CSV summary, versioned JSON export
+
+</td>
+</tr>
+</table>
 
 ## Screens
 
