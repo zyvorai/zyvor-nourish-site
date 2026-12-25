@@ -6,7 +6,7 @@
 
 Public website for Zyvora Nourish: community nutrition and field operations in one self-hosted workspace. **Synthetic data only.** The application source is private; this repository holds website content only.
 
-![Zyvora Nourish](docs/assets/readme-hero.jpg)
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvora Nourish">
 
 ## Live demo
 
