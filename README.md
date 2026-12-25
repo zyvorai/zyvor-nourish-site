@@ -47,3 +47,9 @@ The demo is a browser-local simulation of the same interface. It runs entirely o
 sales@zyvor.dev · security@zyvor.dev
 
 © 2026 Zyvor AI Labs
+
+## License
+
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+
+**Free, with no order** ([Nourish Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
