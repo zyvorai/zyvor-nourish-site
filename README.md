@@ -48,8 +48,12 @@ sales@zyvor.dev · security@zyvor.dev
 
 © 2026 Zyvor AI Labs
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Nourish Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
