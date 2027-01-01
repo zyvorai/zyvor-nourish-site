@@ -103,7 +103,7 @@ Live counts, CSV summary, versioned JSON export
 
 sales@zyvor.dev · security@zyvor.dev
 
-© 2026 Zyvor AI Labs
+© 2027 Zyvor AI Labs
 
 ## Licence
 
